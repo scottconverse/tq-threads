@@ -1,0 +1,10 @@
+Copyright (c) 2026 Scott Converse / TinkerQuarry contributors
+
+Note on GPL-2.0 compatibility
+----------------------------------------------------------------------------
+The MIT License is a permissive license that the Free Software Foundation lists
+as compatible with the GNU General Public License
+(https://www.gnu.org/licenses/license-list.html#Expat). This library may
+therefore be copied into, distributed with, and combined into a GPL-2.0-only
+project; the combined work may be distributed under GPL-2.0-only while this file
+remains under the MIT terms above.
