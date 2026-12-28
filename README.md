@@ -15,6 +15,8 @@
 
 </div>
 
+tq-threads gives OpenSCAD users clean-room, printable screw threads and hardware. [A Fork Commons project](https://forkcommons.org/projects/tq-threads.html).
+
 ---
 
 ## Why tq‑threads
